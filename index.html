@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Silly Sentence Maker</title>
+<meta name="description" content="Press a button to build silly sentences with adjectives, nouns, verbs, adverbs and prepositional phrases.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A6%98%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Silly Sentence Maker</h1>
+<p class="sub">Press the button to build a silly sentence!</p>
+
+<div class="legend" aria-hidden="true">
+  <span class="chip" style="background:var(--adj);color:var(--adj-ink)">adjective</span>
+  <span class="chip" style="background:var(--noun);color:var(--noun-ink)">noun</span>
+  <span class="chip" style="background:var(--verb);color:var(--verb-ink)">verb</span>
+  <span class="chip" style="background:var(--adv);color:var(--adv-ink)">adverb</span>
+  <span class="chip" style="background:var(--prep);color:var(--prep-ink)">where?</span>
+</div>
+
+<div class="theme">
+  <button class="xmas" id="xmas" type="button" aria-pressed="false">
+    <span aria-hidden="true">🎄</span><span id="xmasLabel">Christmas words: Off</span><span class="track" aria-hidden="true"></span>
+  </button>
+</div>
+
+<main class="stage">
+  <div class="sentence" id="sentence" aria-live="polite"></div>
+  <div class="actions"><button class="go" id="go" type="button">Make a sentence!</button></div>
+</main>
+<p class="hint">Tap a lock to keep a word. Then press the button to change the rest.</p>
+
+<script src="script.js"></script>
+</body>
+</html>
